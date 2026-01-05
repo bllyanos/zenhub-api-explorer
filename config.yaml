@@ -1,0 +1,15 @@
+# config.yml
+introspection:
+  introspectionFile: ./docs/schema.json
+
+info:
+  title: "Zenhub API Documentation"
+  version: "1.0.0"
+
+servers:
+  - url: https://api.zenhub.com/public/graphql
+    description: Zenhub Production API
+
+spectaql:
+  embeddable: true
+  targetDir: ./public

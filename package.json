@@ -1,0 +1,18 @@
+{
+  "name": "zenhub-api-explorer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "gen": "npm run intro && npx spectaql@3 -c config.yaml",
+    "intro": "node --env-file=.env index.js",
+    "serve": "npx serve public"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
